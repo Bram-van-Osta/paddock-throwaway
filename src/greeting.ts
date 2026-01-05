@@ -1,5 +1,5 @@
 greeting 1
-hello
+good morning
 greeting 3
 greeting 4
 greeting 5
