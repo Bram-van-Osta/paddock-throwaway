@@ -1,0 +1,9 @@
+name: on-push
+on:
+  push:
+    branches: [paddock-never-pushed]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Never asked by a call."

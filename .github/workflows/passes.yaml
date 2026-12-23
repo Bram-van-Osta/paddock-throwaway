@@ -1,0 +1,8 @@
+name: passes
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pass
+        run: echo "The live suite of Paddock asked for this run."
