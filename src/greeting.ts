@@ -15,6 +15,6 @@ greeting 14
 greeting 15
 greeting 16
 greeting 17
-greeting 18
+goodbye
 greeting 19
 greeting 20
